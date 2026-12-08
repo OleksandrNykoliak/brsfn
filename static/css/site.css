@@ -2124,6 +2124,18 @@
         font-size: calc(0.78rem + var(--text-size-increment));
         opacity: 0.5;
       }
+      .footer-credit {
+        flex-basis: 100%;
+        margin: 0;
+        text-align: right;
+      }
+      .footer-credit a {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+      @media (max-width: 750px) {
+        .footer-credit { text-align: left; }
+      }
       .partner-grid,
       .project-listing-grid {
         display: grid;

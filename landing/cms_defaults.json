@@ -336,6 +336,13 @@
       "label": "Via Ugo Tarchetti 1, 20121 Milano",
       "value": "Via Ugo Tarchetti 1, 20121 Milano"
     },
+    "landing.footer.development-credit": {
+      "page": "Footer",
+      "section": "Page content",
+      "label": "Development and technical support",
+      "value": "Development and technical support —",
+      "value_it": "Sviluppo e assistenza tecnica —"
+    },
     "landing.header.t0001": {
       "page": "Header",
       "section": "Page content",

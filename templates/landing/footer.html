@@ -56,6 +56,11 @@
             >© <span id="year"></span> {% cms_text "landing.footer.t0016" %}</span
           >
           <span>{% cms_text "landing.footer.t0017" %}</span>
+          <p class="footer-credit">
+            {% cms_text "landing.footer.development-credit" as development_credit %}
+            {% if development_credit %}{{ development_credit }}{% elif request.LANGUAGE_CODE == 'it' %}Sviluppo e assistenza tecnica —{% else %}Development and technical support —{% endif %}
+            <a href="https://42mile.com.ua/" target="_blank" rel="noopener noreferrer">42mile</a>
+          </p>
         </div>
       </div>
     </footer>
