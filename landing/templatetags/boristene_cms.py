@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 
 from django import template
 from django.urls import translate_url
-from django.utils.translation import get_language
+from django.utils.translation import get_language, override
 
 from landing.localization import italian_catalog, client_messages
 from django.conf import settings
@@ -98,7 +98,13 @@ def cms_link(context, key):
         email = identity.email if identity else 'associazione@boristenemilano.com'
         value = 'mailto:' + email + value[len(original_mailbox):]
     value = value if _safe_link(value) else fallback
-    return translate_url(value, get_language()) if value.startswith('/') else value
+    if value.startswith('/'):
+        language = get_language()
+        # CMS paths are stored in the default language. Resolve them in that
+        # language even when the visitor is currently viewing an Italian page.
+        with override(settings.LANGUAGE_CODE):
+            return translate_url(value, language)
+    return value
 
 
 @register.simple_tag(takes_context=True)

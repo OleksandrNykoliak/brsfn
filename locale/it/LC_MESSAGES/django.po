@@ -86,8 +86,8 @@ msgid "Monthly project"
 msgstr "Progetto mensile"
 
 #: landing/models.py:47
-msgid "Other projects and collaborations"
-msgstr "Altri progetti e collaborazioni"
+msgid "Other projects"
+msgstr "Altri progetti"
 
 #: landing/models.py:51
 msgid "Current"

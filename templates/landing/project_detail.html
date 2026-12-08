@@ -3,7 +3,7 @@
 {% load static %}
 {% block title %}{{ project.localized.title }} {% cms_text "landing.project-detail.t0001" %}{% endblock %}
 {% block meta_description %}{{ project.localized.short_description|truncatechars:160 }}{% endblock %}
-{% block extra_css %}<link rel="stylesheet" href="{% static 'css/project-gallery.css' %}?v=1">{% endblock %}
+{% block extra_css %}<link rel="stylesheet" href="{% static 'css/project-gallery.css' %}?v=2">{% endblock %}
 {% block content %}
 {% include 'landing/header.html' %}
 <main class="project-page project-layout-v2 editorial-project-detail">
@@ -27,12 +27,15 @@
     {% if project.localized.participants %}<div><dt>{% cms_text "landing.project-detail.t0010" %}</dt><dd>{{ project.localized.participants }}</dd></div>{% endif %}
     {% if project.localized.outcome %}<div><dt>{% cms_text "landing.project-detail.t0011" %}</dt><dd>{{ project.localized.outcome }}</dd></div>{% endif %}
   </dl></section>{% endif %}
-  {% if project.localized.website_text %}<aside class="editorial-project-note">{{ project.localized.website_text|linebreaks }}</aside>{% endif %}
-  {% if project.registration_url %}<p><a class="editorial-text-link" href="{{ project.registration_url }}" target="_blank" rel="noopener noreferrer">{% cms_text "landing.project-detail.t0012" %}</a></p>{% endif %}
-  {% if project.category == 'annual' %}<section class="editorial-detail-section" id="editions"><header class="editorial-detail-head"><h2>{% cms_text "landing.project-detail.t0013" %}</h2><p>{% cms_text "landing.project-detail.t0014" %}</p></header>
-    {% if project.festival_editions.all %}<div class="editorial-stories-grid">{% for edition in project.festival_editions.all %}
+  {% if project.registration_url %}
+    <p><a class="editorial-text-link" href="{{ project.registration_url }}" target="_blank" rel="noopener noreferrer">{% if project.localized.website_text %}{{ project.localized.website_text }}{% else %}{% cms_text "landing.project-detail.t0012" %}{% endif %}</a></p>
+  {% elif project.localized.website_text %}
+    <aside class="editorial-project-note">{{ project.localized.website_text|linebreaks }}</aside>
+  {% endif %}
+  {% if project.category == 'annual' and project.festival_editions.all %}<section class="editorial-detail-section" id="editions"><header class="editorial-detail-head"><h2>{% cms_text "landing.project-detail.t0013" %}</h2><p>{% cms_text "landing.project-detail.t0014" %}</p></header>
+    <div class="editorial-stories-grid">{% for edition in project.festival_editions.all %}
     <a href="{{ edition.get_absolute_url }}" class="editorial-story-card">{% if edition.cover %}<img src="{{ edition.cover.url }}" alt="{{ edition.localized.title|default:project.localized.title }}" loading="lazy">{% endif %}<div><span>{{ edition.year }}{% if edition.localized.location %} · {{ edition.localized.location }}{% endif %}</span><h3>{{ edition.localized.title|default:project.localized.title }}</h3><p>{{ edition.localized.description|truncatewords:26 }}</p><strong>{% cms_text "landing.project-detail.t0015" %}</strong></div></a>
-    {% endfor %}</div>{% else %}<p class="editorial-muted">{% cms_text "landing.project-detail.t0016" %}</p>{% endif %}
+    {% endfor %}</div>
   </section>{% endif %}
   {% if project.category == 'monthly' %}<section class="editorial-detail-section" id="meetings"><header class="editorial-detail-head"><h2>{% cms_text "landing.project-detail.t0017" %}</h2><p>{% cms_text "landing.project-detail.t0018" %}</p></header>
     {% if project.book_club_meetings.all %}<div class="editorial-stories-grid">{% for meeting in project.book_club_meetings.all %}
@@ -40,26 +43,14 @@
     {% endfor %}</div>{% else %}<p class="editorial-muted">{% cms_text "landing.project-detail.t0020" %}</p>{% endif %}
   </section>{% endif %}
   {% if project.events.all %}<section class="editorial-detail-section" id="project-events"><h2>{% cms_text "landing.project-detail.t0022" %}</h2><div class="editorial-event-list">{% for event in project.events.all %}{% include 'components/event_row.html' with event=event %}{% endfor %}</div></section>{% endif %}
-  {% if other_projects %}
-  <section class="editorial-detail-section" id="related-projects">
-    <h2>{% cms_text "landing.project-detail.t0023" %}</h2>
-    <div class="editorial-stories-grid other-projects">
-      {% for other_project in other_projects %}
-      <a class="editorial-story-card" href="{{ other_project.get_absolute_url }}">
-        {% if other_project.image %}<img src="{{ other_project.image.url }}" alt="{{ other_project.localized.title }}" loading="lazy">
-        {% elif other_project.image_url %}<img src="{{ other_project.image_url }}" alt="{{ other_project.localized.title }}" loading="lazy">{% endif %}
-        <div><span>{{ other_project.get_category_display }}</span><h3>{{ other_project.localized.title }}</h3><p>{{ other_project.localized.short_description|truncatewords:24 }}</p><strong>{% cms_text "landing.project-detail.t0024" %}</strong></div>
-      </a>
-      {% endfor %}
+  {% if project.supporters.all or project.partner_credits.all %}
+  <section class="editorial-detail-section editorial-project-patrons" id="project-supporters"><header class="editorial-detail-head"><div><span class="eyebrow">{% cms_text "landing.project-detail.t0025" %}</span><h2>{% cms_text "landing.project-detail.t0026" %}</h2></div><p>{% cms_text "landing.project-detail.t0027" %}</p></header>
+    <div class="editorial-sponsor-grid">
+      {% for supporter in project.supporters.all %}<article class="editorial-sponsor-entry"><div class="editorial-sponsor-logo">{% if supporter.logo %}<img src="{{ supporter.logo.url }}" alt="{{ supporter.name }}" loading="lazy">{% elif supporter.logo_url %}<img src="{{ supporter.logo_url }}" alt="{{ supporter.name }}" loading="lazy">{% else %}<strong>{{ supporter.name }}</strong>{% endif %}<span>{{ supporter.name }} · {{ supporter.get_role_display }}</span></div>{% if supporter.website_url %}<a class="editorial-credit-link" href="{{ supporter.website_url }}" target="_blank" rel="noopener noreferrer">{% cms_text "landing.project-detail.t0028" %}</a>{% endif %}</article>{% endfor %}
+      {% for credit in project.partner_credits.all %}<article class="editorial-sponsor-entry">{% include 'components/credit_logo.html' with partner=credit.partner %}</article>{% endfor %}
     </div>
   </section>
   {% endif %}
-  <section class="editorial-detail-section editorial-project-patrons" id="project-supporters"><header class="editorial-detail-head"><div><span class="eyebrow">{% cms_text "landing.project-detail.t0025" %}</span><h2>{% cms_text "landing.project-detail.t0026" %}</h2></div><p>{% cms_text "landing.project-detail.t0027" %}</p></header>
-    {% if project.supporters.all or project.partner_credits.all %}<div class="editorial-sponsor-grid">
-      {% for supporter in project.supporters.all %}<article class="editorial-sponsor-entry"><div class="editorial-sponsor-logo">{% if supporter.logo %}<img src="{{ supporter.logo.url }}" alt="{{ supporter.name }}" loading="lazy">{% elif supporter.logo_url %}<img src="{{ supporter.logo_url }}" alt="{{ supporter.name }}" loading="lazy">{% else %}<strong>{{ supporter.name }}</strong>{% endif %}<span>{{ supporter.name }} · {{ supporter.get_role_display }}</span></div>{% if supporter.website_url %}<a class="editorial-credit-link" href="{{ supporter.website_url }}" target="_blank" rel="noopener noreferrer">{% cms_text "landing.project-detail.t0028" %}</a>{% endif %}</article>{% endfor %}
-      {% for credit in project.partner_credits.all %}<article class="editorial-sponsor-entry">{% include 'components/credit_logo.html' with partner=credit.partner %}</article>{% endfor %}
-    </div>{% else %}<p class="editorial-muted">{% cms_text "landing.project-detail.t0029" %}</p>{% endif %}
-  </section>
   <section class="editorial-contact-band"><div><h2>{% cms_text "landing.project-detail.t0030" %}</h2><p>{% cms_text "landing.project-detail.t0031" %}</p></div><a href="{% cms_link "landing.project-detail.l0001" %}" class="btn btn--solid">{% cms_text "landing.project-detail.t0032" %}</a></section>
   <nav class="editorial-back-link"><a href="{% url 'projects' %}">{% cms_text "landing.project-detail.t0033" %}</a></nav>
  </div>

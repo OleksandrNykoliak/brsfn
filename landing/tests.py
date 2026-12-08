@@ -52,7 +52,7 @@ class LandingPagesTests(TestCase):
 		for text in ('Reach 50,000 people.', '€70,000', 'Ars Electronica, SARAVÁ', 'A highlighted project note.', 'The complete project story.'):
 			self.assertContains(detail_response, text)
 
-	def test_projects_page_lists_all_categories_without_upcoming_events(self):
+	def test_projects_page_lists_all_categories_and_upcoming_events(self):
 		project_data = (
 			('UNBREAKABLE UKRAINE', Project.FLAGSHIP),
 			('Ukrainian Culture Festival UCRAINA è UCRAINA', Project.ANNUAL),
@@ -89,10 +89,11 @@ class LandingPagesTests(TestCase):
 		self.assertNotContains(home_response, 'Upcoming Events</button>')
 		self.assertNotContains(home_response, 'Annual festival</button>')
 		self.assertNotContains(home_response, 'Book club</button>')
-		for page in (response, home_response):
-			self.assertNotContains(page, '#upcoming')
-			self.assertNotContains(page, 'Festival opening')
-			self.assertNotContains(page, 'href="https://example.com/register"')
+		self.assertContains(response, 'id="upcoming"')
+		self.assertContains(response, 'Festival opening')
+		self.assertContains(response, 'href="https://example.com/register"')
+		self.assertNotContains(home_response, 'Festival opening')
+		self.assertNotContains(home_response, 'href="https://example.com/register"')
 
 	def test_event_registration_action_is_only_shown_when_a_url_exists(self):
 		project = Project.objects.create(title='Project with events', short_description='Project')
@@ -148,7 +149,7 @@ class LandingPagesTests(TestCase):
 		self.assertContains(response, 'href="https://example.com/tickets"')
 		self.assertNotContains(response, 'href="https://example.com/expired-tickets"')
 
-	def test_project_detail_shows_project_specific_supporters_and_other_project_images(self):
+	def test_project_detail_shows_own_supporters_without_other_projects(self):
 		project = Project.objects.create(
 			title='Featured project',
 			slug='featured-project',
@@ -178,9 +179,9 @@ class LandingPagesTests(TestCase):
 		self.assertContains(response, 'Community Patron')
 		self.assertContains(response, 'Cultural Sponsor')
 		self.assertContains(response, 'https://example.com/sponsor.png')
-		self.assertContains(response, 'https://example.com/related.jpg')
-		self.assertContains(response, other_project.title)
-		self.assertContains(response, 'Explore more projects')
+		self.assertNotContains(response, 'https://example.com/related.jpg')
+		self.assertNotContains(response, other_project.title)
+		self.assertNotContains(response, 'Explore more projects')
 		self.assertContains(response, 'Support this project')
 
 

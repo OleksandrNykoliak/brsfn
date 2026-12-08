@@ -44,7 +44,7 @@ class Project(LocalizedModel):
         (FLAGSHIP, _('Flagship project')),
         (ANNUAL, _('Annual project')),
         (MONTHLY, _('Monthly project')),
-        (COLLABORATION, _('Other projects and collaborations')),
+        (COLLABORATION, _('Other projects')),
     ]
 
     STATUS_CHOICES = [
@@ -104,7 +104,8 @@ class Project(LocalizedModel):
     website_text = models.TextField(
         blank=True,
         verbose_name='Website text',
-        help_text='A highlighted editorial note displayed on the full project page.',
+        help_text='External link button label (for example, Support the project). '
+                  'Without an external URL, displayed as an editorial note. Set the Italian label under Italiano.',
     )
 
     image_url = models.URLField(blank=True)

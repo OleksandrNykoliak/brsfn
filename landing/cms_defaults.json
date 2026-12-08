@@ -1833,8 +1833,9 @@
     "landing.projects.t0010": {
       "page": "Projects",
       "section": "Page content",
-      "label": "Collaborations",
-      "value": "Collaborations"
+      "label": "Other projects",
+      "value": "Other projects",
+      "value_it": "Altri progetti"
     },
     "landing.projects.t0011": {
       "page": "Projects",
@@ -1929,8 +1930,9 @@
     "landing.projects.t0026": {
       "page": "Projects",
       "section": "Page content",
-      "label": "Other projects & collaborations",
-      "value": "Other projects & collaborations"
+      "label": "Other projects",
+      "value": "Other projects",
+      "value_it": "Altri progetti"
     },
     "landing.projects.t0027": {
       "page": "Projects",
@@ -4291,6 +4293,27 @@
       "section": "Newsletter",
       "label": "Send my details",
       "value": "Send my details"
+    },
+    "landing.projects.t0035": {
+      "page": "Projects",
+      "section": "YouTube channel",
+      "label": "YouTube channel",
+      "value": "YouTube channel",
+      "value_it": "Canale YouTube"
+    },
+    "landing.projects.t0036": {
+      "page": "Projects",
+      "section": "YouTube channel",
+      "label": "Watch our cultural projects, conversations and event recordings on YouTube.",
+      "value": "Watch our cultural projects, conversations and event recordings on YouTube.",
+      "value_it": "Guarda i nostri progetti culturali, le conversazioni e le registrazioni degli eventi su YouTube."
+    },
+    "landing.projects.t0037": {
+      "page": "Projects",
+      "section": "YouTube channel",
+      "label": "Visit our YouTube channel",
+      "value": "Visit our YouTube channel",
+      "value_it": "Visita il nostro canale YouTube"
     }
   },
   "media": {
@@ -4383,8 +4406,8 @@
     "landing.project-detail.l0001": {
       "page": "Project Detail",
       "section": "Page content",
-      "label": "mailto:associazione@boristenemilano.com?subject=Project%20support%20enquiry",
-      "value": "mailto:associazione@boristenemilano.com?subject=Project%20support%20enquiry"
+      "label": "Contact form",
+      "value": "/?interest=other#newsletter"
     },
     "landing.project-unbreakable.l0001": {
       "page": "Project Unbreakable",
@@ -4431,8 +4454,8 @@
     "landing.support.l0001": {
       "page": "Support",
       "section": "Page content",
-      "label": "mailto:associazione@boristenemilano.com?subject=Boristene%20donation%20or%20membership",
-      "value": "mailto:associazione@boristenemilano.com?subject=Boristene%20donation%20or%20membership"
+      "label": "Contact form",
+      "value": "/?interest=other#newsletter"
     }
   }
 }

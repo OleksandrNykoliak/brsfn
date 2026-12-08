@@ -4,7 +4,7 @@
 {% block title %}{% cms_text "landing.projects.t0001" %}{% endblock %}
 {% block meta_description %}{% cms_text "landing.projects.t0002" %}{% endblock %}
 {% block extra_css %}
- <link rel="stylesheet" href="{% static 'css/projects.css' %}?v=2">
+ <link rel="stylesheet" href="{% static 'css/projects.css' %}?v=3">
 {% endblock %}
 {% block content %}
   {% include 'landing/header.html' %}
@@ -23,6 +23,28 @@
           <p class="editorial-muted">{% cms_text "components.project-placeholder.t0001" %}</p>
         {% endfor %}
       </div>
+
+      <section class="editorial-detail-section" id="upcoming" aria-labelledby="projects-upcoming-title">
+        <header class="editorial-detail-head">
+          <h2 id="projects-upcoming-title">{% cms_text "landing.projects.t0030" %}</h2>
+          <p>{% cms_text "landing.projects.t0031" %}</p>
+        </header>
+        {% if upcoming_events %}
+          <div class="editorial-event-list">
+            {% for event in upcoming_events %}{% include 'components/event_row.html' with event=event %}{% endfor %}
+          </div>
+        {% else %}
+          <p class="editorial-muted">{% cms_text "landing.projects.t0034" %}</p>
+        {% endif %}
+      </section>
+
+      <section class="editorial-detail-section projects-youtube" id="youtube-channel" aria-labelledby="projects-youtube-title">
+        <h2 id="projects-youtube-title">{% cms_text "landing.projects.t0035" %}</h2>
+        <p>{% cms_text "landing.projects.t0036" %}</p>
+        <a class="btn btn--solid" href="{% cms_link 'landing.header.l0003' %}" target="_blank" rel="noopener noreferrer">
+          {% cms_text "landing.projects.t0037" %} <span aria-hidden="true">↗</span>
+        </a>
+      </section>
     </div>
   </main>
   {% include 'landing/footer.html' %}

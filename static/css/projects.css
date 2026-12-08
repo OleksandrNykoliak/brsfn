@@ -1,3 +1,13 @@
+.listing-page {
+  padding-top: max(7rem, calc(env(safe-area-inset-top, 0px) + 6rem));
+}
+
+.projects-youtube > p {
+  max-width: 60ch;
+  margin-bottom: 1.5rem;
+  color: var(--editorial-muted);
+}
+
 .projects-intro {
   max-width: 760px;
 }

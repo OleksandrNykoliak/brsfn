@@ -1,8 +1,10 @@
 from django.shortcuts import get_object_or_404, redirect, render
 from django.core.paginator import Paginator
+from django.db.models import F, Q
 from django.contrib import messages
 from django.urls import reverse
 from django.utils.translation import gettext as _
+from django.utils import timezone
 from django.views.decorators.http import require_http_methods
 
 from .forms import ContactRequestForm
@@ -53,6 +55,9 @@ def homeview(request):
 def projects_list(request):
     return render(request, 'landing/projects.html', {
         'projects': Project.ordered_for_display(),
+        'upcoming_events': Event.objects.filter(
+            Q(date__gte=timezone.localdate()) | Q(date__isnull=True),
+        ).prefetch_related('gallery_images').order_by(F('date').asc(nulls_last=True), 'display_order', 'pk'),
     })
 
 def project_detail(request, slug):
@@ -61,10 +66,8 @@ def project_detail(request, slug):
         slug=slug,
         is_active=True,
     )
-    other_projects = Project.objects.filter(is_active=True).exclude(pk=project.pk)[:3]
     return render(request, 'landing/project_detail.html', {
         'project': project,
-        'other_projects': other_projects,
     })
 
 def about_page(request):
