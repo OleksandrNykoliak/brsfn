@@ -16,6 +16,7 @@
             <ul>
               <li><a href="{% url 'homeview' %}#about">{% cms_text "landing.footer.t0005" %}</a></li>
               <li><a href="{% url 'projects' %}">{% cms_text "landing.footer.t0006" %}</a></li>
+              <li><a href="{% url 'archive' %}">{% cms_text 'landing.archive.heading' %}</a></li>
               <li><a href="{% url 'homeview' %}#patrons">{% cms_text "landing.footer.t0007" %}</a></li>
               <li><a href="{% url 'homeview' %}#faq">{% cms_text "landing.footer.t0008" %}</a></li>
             </ul>
@@ -50,6 +51,7 @@
           </div>
         </div>
         <div class="footer-bottom">
+          <a href="{% url 'privacy-policy' %}">{% cms_text 'landing.privacy.heading' %}</a>
           <span
             >© <span id="year"></span> {% cms_text "landing.footer.t0016" %}</span
           >

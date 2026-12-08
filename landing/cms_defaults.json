@@ -4314,6 +4314,209 @@
       "label": "Visit our YouTube channel",
       "value": "Visit our YouTube channel",
       "value_it": "Visita il nostro canale YouTube"
+    },
+    "landing.archive.title": {
+      "page": "Archive",
+      "section": "SEO pages",
+      "label": "Archive | Boristene",
+      "value": "Archive | Boristene",
+      "value_it": "Archivio | Boristene"
+    },
+    "landing.archive.heading": {
+      "page": "Archive",
+      "section": "SEO pages",
+      "label": "Archive",
+      "value": "Archive",
+      "value_it": "Archivio"
+    },
+    "landing.archive.description": {
+      "page": "Archive",
+      "section": "SEO pages",
+      "label": "Explore past Boristene events, festival editions, book club meetings and project reports.",
+      "value": "Explore past Boristene events, festival editions, book club meetings and project reports.",
+      "value_it": "Esplora gli eventi passati di Boristene, le edizioni del festival, gli incontri del club del libro e i resoconti dei progetti."
+    },
+    "landing.archive.open": {
+      "page": "Archive",
+      "section": "SEO pages",
+      "label": "Read the report",
+      "value": "Read the report",
+      "value_it": "Leggi il resoconto"
+    },
+    "landing.archive.empty": {
+      "page": "Archive",
+      "section": "SEO pages",
+      "label": "Reports from our past activities will appear here as they are published.",
+      "value": "Reports from our past activities will appear here as they are published.",
+      "value_it": "I resoconti delle nostre attività passate appariranno qui quando saranno pubblicati."
+    },
+    "landing.privacy.title": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Privacy Policy | Boristene",
+      "value": "Privacy Policy | Boristene",
+      "value_it": "Informativa sulla privacy | Boristene"
+    },
+    "landing.privacy.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Privacy Policy",
+      "value": "Privacy Policy",
+      "value_it": "Informativa sulla privacy"
+    },
+    "landing.privacy.description": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "How Boristene handles website enquiries, contact details, essential cookies and your privacy requests.",
+      "value": "How Boristene handles website enquiries, contact details, essential cookies and your privacy requests.",
+      "value_it": "Come Boristene tratta le richieste dal sito, i dati di contatto, i cookie tecnici e le richieste relative alla privacy."
+    },
+    "landing.privacy.updated": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Updated: 8 December 2026",
+      "value": "Updated: 8 December 2026",
+      "value_it": "Aggiornata: 8 dicembre 2026"
+    },
+    "landing.privacy.controller.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "1. Data controller and contact",
+      "value": "1. Data controller and contact",
+      "value_it": "1. Titolare del trattamento e contatti"
+    },
+    "landing.privacy.controller.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "The association is responsible for personal data submitted through this website. For questions about this policy or your data, contact",
+      "value": "The association is responsible for personal data submitted through this website. For questions about this policy or your data, contact",
+      "value_it": "L’associazione è responsabile dei dati personali inviati attraverso questo sito. Per domande sulla presente informativa o sui tuoi dati, contatta"
+    },
+    "landing.privacy.data.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "2. Information you provide",
+      "value": "2. Information you provide",
+      "value_it": "2. Informazioni che fornisci"
+    },
+    "landing.privacy.data.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "The contact form collects your name, email address, optional phone number, selected interest, message, consent and submission time. You can contact us by email instead. Do not incl",
+      "value": "The contact form collects your name, email address, optional phone number, selected interest, message, consent and submission time. You can contact us by email instead. Do not include sensitive personal information that is unnecessary for your enquiry.",
+      "value_it": "Il modulo di contatto raccoglie nome, indirizzo email, numero di telefono facoltativo, interesse selezionato, messaggio, consenso e data di invio. In alternativa puoi contattarci via email. Non includere dati personali sensibili non necessari alla richiesta."
+    },
+    "landing.privacy.purposes.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "3. Purposes and consent",
+      "value": "3. Purposes and consent",
+      "value_it": "3. Finalità e consenso"
+    },
+    "landing.privacy.purposes.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "We use the details you submit to answer enquiries and follow up on the volunteering, updates or other interest you select. Where we ask for consent, you may withdraw it by contacti",
+      "value": "We use the details you submit to answer enquiries and follow up on the volunteering, updates or other interest you select. Where we ask for consent, you may withdraw it by contacting us; withdrawal does not affect earlier lawful processing. Submitting the form saves an enquiry for the team: it does not automatically enrol you in an email marketing service or process a payment.",
+      "value_it": "Usiamo i dati inviati per rispondere alle richieste e dare seguito all’interesse selezionato: volontariato, aggiornamenti o altro. Quando chiediamo il consenso, puoi revocarlo contattandoci; la revoca non pregiudica la liceità del trattamento precedente. L’invio del modulo salva una richiesta per il team: non attiva automaticamente un servizio di email marketing e non elabora pagamenti."
+    },
+    "landing.privacy.storage.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "4. Access, storage and retention",
+      "value": "4. Access, storage and retention",
+      "value_it": "4. Accesso, conservazione e durata"
+    },
+    "landing.privacy.storage.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Enquiries are stored in the website database and reviewed by authorised association staff. We retain them for the time needed to handle the request and its follow-up, subject to ap",
+      "value": "Enquiries are stored in the website database and reviewed by authorised association staff. We retain them for the time needed to handle the request and its follow-up, subject to applicable legal obligations. Hosting and technical maintenance providers may process data as necessary to operate the service. Contact us to request deletion or information about the handling of a particular enquiry.",
+      "value_it": "Le richieste sono conservate nel database del sito e consultate dal personale autorizzato dell’associazione. Le conserviamo per il tempo necessario a gestire la richiesta e il relativo seguito, fatti salvi gli obblighi di legge applicabili. I fornitori di hosting e manutenzione tecnica possono trattare i dati nella misura necessaria al funzionamento del servizio. Contattaci per chiedere la cancellazione o informazioni sulla gestione di una richiesta specifica."
+    },
+    "landing.privacy.cookies.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "5. Essential cookies",
+      "value": "5. Essential cookies",
+      "value_it": "5. Cookie tecnici"
+    },
+    "landing.privacy.cookies.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "The website uses technical cookies when needed for form security, session management and your language selection. This Django website does not include an analytics or advertising i",
+      "value": "The website uses technical cookies when needed for form security, session management and your language selection. This Django website does not include an analytics or advertising integration. Browser cookie settings let you control or delete cookies; disabling essential cookies may prevent forms or sign-in from working.",
+      "value_it": "Il sito usa cookie tecnici quando necessari per la sicurezza dei moduli, la gestione delle sessioni e la lingua selezionata. Questo sito Django non include integrazioni di analisi statistica o pubblicità. Le impostazioni del browser consentono di controllare o eliminare i cookie; disabilitare quelli essenziali può impedire il funzionamento dei moduli o dell’accesso."
+    },
+    "landing.privacy.external.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "6. External resources and websites",
+      "value": "6. External resources and websites",
+      "value_it": "6. Risorse e siti esterni"
+    },
+    "landing.privacy.external.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Some pages load fonts from Google Fonts or images from external image providers. When your browser requests those resources, the receiving provider sees technical connection inform",
+      "value": "Some pages load fonts from Google Fonts or images from external image providers. When your browser requests those resources, the receiving provider sees technical connection information such as your IP address. Links to YouTube, social networks, ticketing and other external sites open services governed by their own privacy policies. Event registration on an external platform is handled by that platform. Video players connect to YouTube only after you choose to load a video.",
+      "value_it": "Alcune pagine caricano caratteri da Google Fonts o immagini da fornitori esterni. Quando il browser richiede tali risorse, il fornitore riceve informazioni tecniche sulla connessione, come l’indirizzo IP. I link a YouTube, social network, biglietterie e altri siti esterni aprono servizi disciplinati dalle rispettive informative. Le registrazioni agli eventi su piattaforme esterne sono gestite da tali piattaforme. I lettori video si collegano a YouTube solo dopo che scegli di caricare un video."
+    },
+    "landing.privacy.rights.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "7. Your rights",
+      "value": "7. Your rights",
+      "value_it": "7. I tuoi diritti"
+    },
+    "landing.privacy.rights.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "Under applicable data protection law, you may request access, correction, erasure, restriction or portability of your data and object to processing where those rights apply. You ma",
+      "value": "Under applicable data protection law, you may request access, correction, erasure, restriction or portability of your data and object to processing where those rights apply. You may also withdraw consent and lodge a complaint with the competent supervisory authority, including the Italian Garante per la protezione dei dati personali. Send privacy requests to the association email below.",
+      "value_it": "Ai sensi della normativa applicabile puoi chiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati e opporti al trattamento quando tali diritti sono applicabili. Puoi inoltre revocare il consenso e presentare un reclamo all’autorità di controllo competente, incluso il Garante per la protezione dei dati personali. Invia le richieste relative alla privacy all’email dell’associazione indicata di seguito."
+    },
+    "landing.privacy.changes.heading": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "8. Updates to this policy",
+      "value": "8. Updates to this policy",
+      "value_it": "8. Aggiornamenti dell’informativa"
+    },
+    "landing.privacy.changes.text": {
+      "page": "Privacy Policy",
+      "section": "SEO pages",
+      "label": "We publish changes to this policy on this page and update the revision date. Please check the policy when using a new feature or submitting a new enquiry.",
+      "value": "We publish changes to this policy on this page and update the revision date. Please check the policy when using a new feature or submitting a new enquiry.",
+      "value_it": "Pubblichiamo le modifiche su questa pagina aggiornando la data di revisione. Consulta l’informativa quando usi una nuova funzione o invii una nuova richiesta."
+    },
+    "landing.video.play": {
+      "page": "Videos",
+      "section": "Video player",
+      "label": "Play video",
+      "value": "Play video",
+      "value_it": "Riproduci il video"
+    },
+    "landing.video.external": {
+      "page": "Videos",
+      "section": "Video player",
+      "label": "Watch on YouTube",
+      "value": "Watch on YouTube",
+      "value_it": "Guarda su YouTube"
+    },
+    "landing.video.heading": {
+      "page": "Videos",
+      "section": "Video player",
+      "label": "Videos",
+      "value": "Videos",
+      "value_it": "Video"
+    },
+    "landing.projects.video-introduction": {
+      "page": "Projects",
+      "section": "YouTube channel",
+      "label": "Video channel introduction",
+      "value": "The BORISTENE Association runs two YouTube channels – Boristene Association and Venerdì con Boristene. On these channels, we conduct interviews with distinguished figures and history experts, sharing objective and truthful stories that have long been overlooked, misrepresented, or hidden.\n\nWe also translate and present professionally produced Ukrainian media content, delivering it in high-quality video with expert commentary.\n\nOur goal is to explain to the Italian audience the truth about Ukraine, offering verified facts, informed opinions, and insights from professionals, bringing clarity to stories that were previously obscured.",
+      "value_it": "L’associazione BORISTENE gestisce due canali YouTube: Boristene Association e Venerdì con Boristene. Su questi canali intervistiamo personalità di rilievo ed esperti di storia, condividendo racconti obiettivi e veritieri a lungo trascurati, rappresentati in modo distorto o nascosti.\n\nTraduciamo e presentiamo anche contenuti dei media ucraini realizzati professionalmente, proponendoli in video di alta qualità con il commento di esperti.\n\nIl nostro obiettivo è raccontare al pubblico italiano la verità sull’Ucraina, offrendo fatti verificati, opinioni informate e approfondimenti di professionisti per fare chiarezza su storie precedentemente oscurate."
     }
   },
   "media": {
@@ -4456,6 +4659,12 @@
       "section": "Page content",
       "label": "Contact form",
       "value": "/?interest=other#newsletter"
+    },
+    "landing.projects.venerdi-channel": {
+      "page": "Projects",
+      "section": "YouTube channel",
+      "label": "Venerdì con BORISTENE",
+      "value": "https://www.youtube.com/@Venerd%C3%AC_con_BORISTENE"
     }
   }
 }

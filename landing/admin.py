@@ -427,7 +427,7 @@ class ActivityAdmin(StudioAdmin):
 from django.utils.html import format_html
 from django.urls import reverse
 from django.contrib import messages
-from .models import (SiteText, SiteMedia, SiteLink, SiteIdentity, SupportTier)
+from .models import (SiteText, SiteMedia, SiteLink, SiteIdentity, SupportTier, LegacyRedirect)
 
 
 class ContentStudioAdmin(StudioAdmin):
@@ -435,6 +435,14 @@ class ContentStudioAdmin(StudioAdmin):
     save_on_top = True
     class Media:
         css = {'all': ('css/admin_studio.css',)}
+
+
+@admin.register(LegacyRedirect)
+class LegacyRedirectAdmin(ContentStudioAdmin):
+    list_display = ('old_path', 'new_path', 'is_active')
+    list_filter = ('is_active',)
+    search_fields = ('old_path', 'new_path')
+    fields = ('old_path', 'new_path', 'is_active')
 
 
 @admin.register(SiteText)

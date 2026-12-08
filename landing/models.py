@@ -510,7 +510,7 @@ class Activity(LocalizedModel):
     ]
 
     title = models.CharField(max_length=180)
-    description = models.TextField()
+    description = models.TextField(blank=True)
     date = models.DateField(null=True, blank=True)
 
     activity_type = models.CharField(
@@ -802,6 +802,46 @@ class SupportTier(LocalizedModel):
 
     def __str__(self):
         return self.name
+
+
+class LegacyRedirect(models.Model):
+    old_path = models.CharField(max_length=1000, unique=True, help_text='Exact old path, for example /about-us. No domain or query string.')
+    new_path = models.CharField(max_length=2000, blank=True, help_text='Final local URL, optionally with ?query or #anchor. Empty only for inactive entries.')
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        ordering = ('old_path',)
+        verbose_name = 'Legacy redirect'
+        verbose_name_plural = 'Legacy redirects'
+
+    def clean(self):
+        super().clean()
+        from .seo import final_redirect_target, public_path_exists, validate_local_url
+        try:
+            validate_local_url(self.old_path, source=True)
+        except ValidationError as error:
+            raise ValidationError({'old_path': error.messages})
+        if not self.is_active:
+            if self.new_path:
+                try:
+                    validate_local_url(self.new_path)
+                except ValidationError as error:
+                    raise ValidationError({'new_path': error.messages})
+            return
+        if public_path_exists(self.old_path):
+            raise ValidationError({'old_path': 'An existing public page cannot be replaced by a legacy redirect.'})
+        redirects = dict(type(self).objects.exclude(pk=self.pk).filter(is_active=True).values_list('old_path', 'new_path'))
+        try:
+            self.new_path = final_redirect_target(self.new_path, source_path=self.old_path, redirect_map=redirects)
+        except ValidationError as error:
+            raise ValidationError({'new_path': error.messages})
+
+    def save(self, *args, **kwargs):
+        self.full_clean()
+        return super().save(*args, **kwargs)
+
+    def __str__(self):
+        return f'{self.old_path} → {self.new_path or "pending"}'
 
 
 class ContactRequest(models.Model):

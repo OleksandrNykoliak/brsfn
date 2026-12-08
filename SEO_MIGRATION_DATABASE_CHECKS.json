@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-08T15:21:06.441475+00:00",
+  "backup": "backups/before_seo_migration_20261208_141312.sqlite3",
+  "new_landing_records": 418,
+  "added_by_table": {
+    "landing_sitemedia": 138,
+    "landing_sitelink": 4,
+    "landing_activity": 19,
+    "landing_bookclubmeeting": 2,
+    "landing_bookclubmeetingphoto": 3,
+    "landing_event": 19,
+    "landing_eventgalleryimage": 75,
+    "landing_festivaledition": 2,
+    "landing_festivaleditionphoto": 22,
+    "landing_sitetext": 54,
+    "landing_teammember": 9,
+    "landing_legacyredirect": 71
+  },
+  "original_rows_deleted": [],
+  "original_rows_modified": [
+    {
+      "table": "landing_project",
+      "id": 6,
+      "fields": [
+        "image"
+      ]
+    }
+  ],
+  "verified_original_media_sha256": 222,
+  "image_files": 220,
+  "native_video_files": 2,
+  "total_media_bytes": 119677204,
+  "new_records_full_clean_passed": 418
+}

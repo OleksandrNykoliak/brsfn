@@ -1,0 +1,2267 @@
+{
+  "checked_at": "2026-12-08T15:38:13.219661+00:00",
+  "verification_scope": "Local running Django HTTP server; the production Webflow origin is unchanged.",
+  "local_origin": "http://127.0.0.1:4456",
+  "public_origin": "https://www.boristene.com",
+  "legacy_inventory_urls": 42,
+  "csv_rows": 76,
+  "active_redirects": 71,
+  "sitemap_urls": 72,
+  "downloaded_images": 220,
+  "downloaded_native_video_files": 2,
+  "confirmed_youtube_urls": 18,
+  "native_video_clips": 1,
+  "http_requests": 374,
+  "failed_checks": [],
+  "verified_legacy_rows": 74,
+  "source_unavailable_urls": [
+    "https://www.boristene.com/education",
+    "https://www.boristene.com/it-privacy-policy"
+  ],
+  "responses": [
+    {
+      "method": "GET",
+      "path": "/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/about-us",
+      "http_status": 301,
+      "location": "/about/"
+    },
+    {
+      "method": "GET",
+      "path": "/about/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/about-us/",
+      "http_status": 301,
+      "location": "/about/"
+    },
+    {
+      "method": "GET",
+      "path": "/archive",
+      "http_status": 301,
+      "location": "/archive/"
+    },
+    {
+      "method": "GET",
+      "path": "/archive/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/contact",
+      "http_status": 301,
+      "location": "/#newsletter"
+    },
+    {
+      "method": "GET",
+      "path": "/#newsletter",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/contact/",
+      "http_status": 301,
+      "location": "/#newsletter"
+    },
+    {
+      "method": "GET",
+      "path": "/education",
+      "http_status": 404,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-about-us",
+      "http_status": 301,
+      "location": "/it/about/"
+    },
+    {
+      "method": "GET",
+      "path": "/it/about/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-about-us/",
+      "http_status": 301,
+      "location": "/it/about/"
+    },
+    {
+      "method": "GET",
+      "path": "/it-archive",
+      "http_status": 301,
+      "location": "/it/archive/"
+    },
+    {
+      "method": "GET",
+      "path": "/it/archive/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-archive/",
+      "http_status": 301,
+      "location": "/it/archive/"
+    },
+    {
+      "method": "GET",
+      "path": "/it-boristene---home",
+      "http_status": 301,
+      "location": "/it/"
+    },
+    {
+      "method": "GET",
+      "path": "/it/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-boristene---home/",
+      "http_status": 301,
+      "location": "/it/"
+    },
+    {
+      "method": "GET",
+      "path": "/it-contact",
+      "http_status": 301,
+      "location": "/it/#newsletter"
+    },
+    {
+      "method": "GET",
+      "path": "/it/#newsletter",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-contact/",
+      "http_status": 301,
+      "location": "/it/#newsletter"
+    },
+    {
+      "method": "GET",
+      "path": "/it-edication",
+      "http_status": 301,
+      "location": "/it/projects/#youtube-channel"
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/#youtube-channel",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-edication/",
+      "http_status": 301,
+      "location": "/it/projects/#youtube-channel"
+    },
+    {
+      "method": "GET",
+      "path": "/it-news",
+      "http_status": 301,
+      "location": "/it/projects/"
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-news/",
+      "http_status": 301,
+      "location": "/it/projects/"
+    },
+    {
+      "method": "GET",
+      "path": "/it-privacy-policy",
+      "http_status": 404,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-support",
+      "http_status": 301,
+      "location": "/it/support/"
+    },
+    {
+      "method": "GET",
+      "path": "/it/support/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it-support/",
+      "http_status": 301,
+      "location": "/it/support/"
+    },
+    {
+      "method": "GET",
+      "path": "/news",
+      "http_status": 301,
+      "location": "/projects/"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/news/",
+      "http_status": 301,
+      "location": "/projects/"
+    },
+    {
+      "method": "GET",
+      "path": "/old-home",
+      "http_status": 301,
+      "location": "/"
+    },
+    {
+      "method": "GET",
+      "path": "/old-home/",
+      "http_status": 301,
+      "location": "/"
+    },
+    {
+      "method": "GET",
+      "path": "/our-videos",
+      "http_status": 301,
+      "location": "/projects/#youtube-channel"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/#youtube-channel",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/our-videos/",
+      "http_status": 301,
+      "location": "/projects/#youtube-channel"
+    },
+    {
+      "method": "GET",
+      "path": "/privacy-policy",
+      "http_status": 301,
+      "location": "/privacy-policy/"
+    },
+    {
+      "method": "GET",
+      "path": "/privacy-policy/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/register-to-event",
+      "http_status": 301,
+      "location": "/projects/#upcoming"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/#upcoming",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/register-to-event/",
+      "http_status": 301,
+      "location": "/projects/#upcoming"
+    },
+    {
+      "method": "GET",
+      "path": "/robots.txt",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/sitemap.xml",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/a-lecture-by-yaryna-grusha",
+      "http_status": 301,
+      "location": "/events/1/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/1/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/1/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/a-lecture-by-yaryna-grusha/",
+      "http_status": 301,
+      "location": "/events/1/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/book-club-with-marta-serafini",
+      "http_status": 301,
+      "location": "/projects/book-club-boristene/meetings/1/"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/book-club-boristene/meetings/1/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/book-club-boristene/meetings/1/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/book-club-with-marta-serafini/",
+      "http_status": 301,
+      "location": "/projects/book-club-boristene/meetings/1/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/book-presentation-by-ksenia-konstantinenko",
+      "http_status": 301,
+      "location": "/events/2/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/2/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/2/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/book-presentation-by-ksenia-konstantinenko/",
+      "http_status": 301,
+      "location": "/events/2/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/boristene-book-club",
+      "http_status": 301,
+      "location": "/projects/book-club-boristene/meetings/2/"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/book-club-boristene/meetings/2/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/book-club-boristene/meetings/2/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/boristene-book-club/",
+      "http_status": 301,
+      "location": "/projects/book-club-boristene/meetings/2/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/boristene-film-forum-documentary-series",
+      "http_status": 301,
+      "location": "/events/3/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/3/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/3/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/boristene-film-forum-documentary-series/",
+      "http_status": 301,
+      "location": "/events/3/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/bringing-ukraines-voice-to-italian-television",
+      "http_status": 301,
+      "location": "/events/4/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/4/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/4/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/bringing-ukraines-voice-to-italian-television/",
+      "http_status": 301,
+      "location": "/events/4/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/grand-christmas-concert",
+      "http_status": 301,
+      "location": "/events/5/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/5/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/5/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/grand-christmas-concert/",
+      "http_status": 301,
+      "location": "/events/5/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/le-anime-di-mariupol-2",
+      "http_status": 301,
+      "location": "/events/6/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/6/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/6/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/le-anime-di-mariupol-2/",
+      "http_status": 301,
+      "location": "/events/6/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-dedicated-to-sofiia-yablonska-ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/events/7/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/7/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/7/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-dedicated-to-sofiia-yablonska-ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/events/7/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-dedicated-to-traveling-around-ukraine-ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/events/8/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/8/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/8/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-dedicated-to-traveling-around-ukraine-ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/events/8/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-nataliia-kryvda-ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/events/9/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/9/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/9/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-nataliia-kryvda-ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/events/9/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-viktoriya-zvarych-ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/events/10/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/10/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/10/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-viktoriya-zvarych-ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/events/10/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-yaroslav-hrytsak-ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/events/11/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/11/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/11/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lecture-of-yaroslav-hrytsak-ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/events/11/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lectures-by-professor-yaroslav-hrytsak",
+      "http_status": 301,
+      "location": "/events/12/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/12/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/12/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/lectures-by-professor-yaroslav-hrytsak/",
+      "http_status": 301,
+      "location": "/events/12/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/nik-sheva-concert",
+      "http_status": 301,
+      "location": "/events/13/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/13/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/13/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/nik-sheva-concert/",
+      "http_status": 301,
+      "location": "/events/13/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/screening-of-from-ukraine-to-hollywood",
+      "http_status": 301,
+      "location": "/events/14/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/14/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/14/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/screening-of-from-ukraine-to-hollywood/",
+      "http_status": 301,
+      "location": "/events/14/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/the-immersive-performance-unbreakable-ukraine",
+      "http_status": 301,
+      "location": "/events/15/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/15/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/15/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/the-immersive-performance-unbreakable-ukraine/",
+      "http_status": 301,
+      "location": "/events/15/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-festival",
+      "http_status": 301,
+      "location": "/projects/ukraine-is-ukraine-festival/editions/2024/"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-festival/",
+      "http_status": 301,
+      "location": "/projects/ukraine-is-ukraine-festival/editions/2024/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-second-edition",
+      "http_status": 301,
+      "location": "/events/16/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/16/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/16/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-second-edition/",
+      "http_status": 301,
+      "location": "/events/16/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-third-edition",
+      "http_status": 301,
+      "location": "/projects/ukraine-is-ukraine-festival/editions/2026/"
+    },
+    {
+      "method": "GET",
+      "path": "/projects/ukraine-is-ukraine-festival/editions/2026/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/ukraine-is-ukraine-festival/editions/2026/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-is-ukraine-third-edition/",
+      "http_status": 301,
+      "location": "/projects/ukraine-is-ukraine-festival/editions/2026/"
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-through-the-lens-of-massimo-listri",
+      "http_status": 301,
+      "location": "/events/17/"
+    },
+    {
+      "method": "GET",
+      "path": "/events/17/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/17/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/statya/ukraine-through-the-lens-of-massimo-listri/",
+      "http_status": 301,
+      "location": "/events/17/"
+    },
+    {
+      "method": "GET",
+      "path": "/support",
+      "http_status": 301,
+      "location": "/support/"
+    },
+    {
+      "method": "GET",
+      "path": "/support/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/join/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/join/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/privacy-policy/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/unbreakable-ukraine/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/unbreakable-ukraine/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/souls-of-mariupol/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/souls-of-mariupol/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/ukraine-is-ukraine-festival/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/ukraine-is-ukraine-festival/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/ukrainian-cultural-diplomacy-in-italy/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/ukrainian-cultural-diplomacy-in-italy/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/rally-against-russian-propaganda-bologna/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/rally-against-russian-propaganda-bologna/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/projects/book-club-boristene/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/projects/book-club-boristene/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/events/18/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/18/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/events/19/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "GET",
+      "path": "/it/events/19/",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ed0fe1c21616618130b0.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/56565b76b16c31f7bbda.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/70f86c0d5327c72e020f.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/989c9e28dab472298ddc.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/58be76408ac640715c0d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/624f06a089ee8dbb8cf1.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/53e4c4cac0d6c779b7b1.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7e5887f14e2cadd08eaf.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2e65b84e7c9cb7f34a5a.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/290f171a7c7b301056bc.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/273c4027c4fd99853620.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5442fc4ec0c8c8a26569.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2682c3817cd4f0b72eba.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/44bb662cc65929178d14.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a2516a516d40d77a179f.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8965efa9554093d20bec.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ed7ab2ce8b1959bf2a7a.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/cef2a3dc0054b9f32796.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5b61c2581b7080c1b41a.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/83138de08df377b26862.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/88edb092556d4867ffed.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/98bb4f2443f1a19579ac.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b9ed1939027df444279b.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/aa89e36e24ab2de978eb.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fcc38ff92b386d0e2f8d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/800c81b9cb1b45518b75.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8151d347ff2b45cbf67d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/160eb97a1ac185d5bea4.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/318b07c9434bd5a46d8f.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d264fa43f5ea6f3fa7c9.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/01dd44f05fe0bf225c17.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3c57dabee2e8e57790ee.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/097c7f2a98ddeb32304b.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2c3ffbd496d532146951.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5e60a592967adac565a6.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e42d896db855be506b92.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7d2f89ec7d278e9f46e6.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fe2cbeed978ed4dcc63d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b5771a5d37a0f9a7b8f0.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3c6117640a60974d95b6.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1659cbbe7e73057fa77c.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/280c1f70359cd5534d80.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fdd74c8a6daeaa548f6d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4bf6801eaaa94c78f886.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/295b757109100ddaba9d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4bc238b8609c2dca07a0.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fd806d3a30403740a7b4.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/340d7604e37fd43c64b0.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/baf3eeecf2a621d8ba97.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/40e6d6c50301d9fa8aaf.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fd694e323edc2a61b851.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8c3264c2fdd67c5c7a20.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6f37f7beede360e1186d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/edfd05e9d045124adb75.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d1f1028205864e65cd2d.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9dd4d8e977863cfe7504.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/035c72b428f084af8381.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/09cf39b13a6a9660b96e.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a01b1ce3d46bb940f8f7.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/dbe9900282f42e326a80.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b5dc5c9e7019e4ef1522.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/efc4f34a476aaa9d4814.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5e178232c85bf0f8ceda.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c4b0f81b39609111f1f3.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/05985da3eef3268871dc.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5b47ac47cf81f5dd7d66.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5ca27bdd0598e129c0e2.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/623f85237be77fec111b.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/0b36439869c8e863e3a7.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b7f93269bf5b634a4364.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2771413a2c3646794d56.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ff498f8299b6f35d83b3.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fcfbaf2f7c83a9a3e584.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8edaccff2a38f4fee000.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ad1a195bcc22aceeb2d0.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6745cfd40caefe8f0f48.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/60c02746a90513b95069.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/69bed0060f4f9fb5dafd.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4c5ef2424858081e4081.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/736490a23820365faa05.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e9eaf1a9547aa6d78b7a.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/726ca3b0860c6c4b0783.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/0e08c0835204780785aa.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e8ff2c5ee1d1f4d8fd66.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/bf97896f01f666996f26.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6d74767639b37b14bcc0.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/92871a4d03473e4edda4.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/04c649c3e1d980b7a28e.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/202e45a5b5f857a91f3e.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8d4e64d67ba6b56ec630.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3dcf1923593c01db3068.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/39c39dbc5bfb79b34044.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/12ab50a32d97cd365db5.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b18c99566d2eb47e7f04.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8c8c08d985889b19d45d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/815ac5469c9170a8b991.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/222eb420e25b33aa5780.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a9b1754f60e22ca97d6e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5ba9b0800731253bfcd9.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2f9a40314692b9f33a5b.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/25d9e383d3fa7d504d0e.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/62036d4fcb3fee966648.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ad53ca9faf4813affc73.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/83f826eda9cdf81308e9.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/081b59699f8af2b020b1.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/626cb62716f67eeec02b.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/cce0a7ff1419d0aca2f0.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/f6593e8e419c3fffaeaa.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a121610ae7c4c4282859.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d573c269827be0ee0c39.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e18c1f6c1683a2e2c030.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/789426ed4f00f0d10fae.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1d25e59595406da6e1b9.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4c4f89f7b542745afc03.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1b2b11d212ed5c201620.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/db33aceb025c10cb848d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9f0c993e0633c1832177.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6f954698ea1c92f64e22.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/18fb731ea0e714413c48.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/178812f3e13fb9906634.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/fd9cf9888357e2321557.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7b3c3025af1805de71fc.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/19da7a7435943e4300fe.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/33c66ae2d1ef40464b1e.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/aa4194c32d79ca24afe1.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b7c4ca207d6ea38b6f0e.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c2c910e7a8c0cbe1ca6e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b427b1e44580affed26d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/168c476f96761c2de248.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c4f8631f4bf669fa7a0d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/52e729cba9a11e4a2380.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a4e983943c987dd566a7.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ac9ad1e84e1217124c92.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/68c2d3ffea355bd7d1d7.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1179b0f365cec6497dde.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8ffae41f42bab4dbb2e4.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/676e6e94ccc53de445d1.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/33cfcf532a10401d157c.webp",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9e8e464b6c693bd2da16.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/986392b8810b9b08cf77.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8f731dd887efcb089ff7.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4d775950c5b9fc8ef602.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9e3f5fb3cf9f3c197a2e.webp",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5c2f4f761d38059b5773.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9c0d107ebd447de154b2.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/007512e87990f54920df.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7f2b18195bb99182b79f.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8540c103d890aff80507.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e5f548942e0f4c7564ef.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/f817c4ef2b4fb8bde8a4.png",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6b8ebe2332f4b225ee2c.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/73c872a8cf93f5c19479.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2426c9e55d22e9a37a4b.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/2bd6f60643394fdbf0a5.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/44a9f02a40a229f3239c.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6088a9b8d7de29ef2733.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/f54fb09efd31e1d29c7c.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/cfd5489165582cf3acfc.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b26a86e54a3f7da29765.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1e906f3bfe11ac192986.jpg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/04398f179325fbafca75.mp4",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/dd3e70dda58482b5ef90.webm",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3d6f843c3644b4b9538e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/cb6812639950a36ca728.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/29c51738b16dfb5b448a.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c70af57650505812c77d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d7e53f714f1b5233b7f2.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/a21df2fcc5811fb68f01.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ddaa56077bf4095184cd.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/63fac2073dc573b120d3.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/0a25311b37e2b635149e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/16593914350832934016.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8e539aa44dbe909bf268.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ba1de74553346ded96ae.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1be3275a2230984b710a.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d30547a603104e3598b3.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c62862fbf5462d0cc520.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6fca626cb6a45429ef82.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/f8156b901174bd01caa0.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/f02bf5c575a397223f62.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9ff91078c549d3237cf9.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c1a7637e90fe5bab1d10.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c65a4fcac0beabf9d7e0.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/99d82596346672266849.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7b1416cbd624c734eb86.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d61479255145a9e9fd74.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/1633190629fe875ef6a6.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/9617df4f601ab7136402.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/942effb63abf32b34c41.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d27b03707a3d4f5df5c8.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d0366c6d63597c25d926.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c9251c140a5558e9159b.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b388e24013e965f99253.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/00a32dedadfbdc3b7b27.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/5fa74d0f7cc260ec478d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/04d22145688a128c4cd5.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/366471b6c3346e77322b.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/662b664020f4256ed70d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/d5f83b8c048c95871a6e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/78dd1663308e4b995353.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/7d4922bbf7ab7ed5391e.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ff66c842ff5e132f4e50.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b064a4cba02924537b69.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4858d34850c8b46c3210.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3482c57dc34b9bbd614a.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/42bf9b0d0b40714f5c4d.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/92c576339b97e84dd2e5.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/b7c77ac39af73546d09c.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/595ddbfe60e16b470e3c.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/4dbebc548b5d638550ff.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/c1376886e78abc797cae.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/828ca4f959c5df36d1c2.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e091f2cf90474d4f4bab.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/6316540a6d252996ac02.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/332b0b6465e4cdeda943.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/8754b509c05f9464a392.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/3d53fba20015e37b4a3b.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/327e78f04ba440b5e397.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/ba18b26a2720d2028e84.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/e7f91bd25acb7ba0a347.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/106043683011860962ee.jpeg",
+      "http_status": 200,
+      "location": null
+    },
+    {
+      "method": "HEAD",
+      "path": "/media/legacy/bf5d40fe426206595215.jpeg",
+      "http_status": 200,
+      "location": null
+    }
+  ]
+}

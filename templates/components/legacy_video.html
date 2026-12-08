@@ -1,0 +1,8 @@
+{% load boristene_cms %}
+{% youtube_id video_url as video_id %}
+{% if video_id %}
+<div class="legacy-video" data-video-id="{{ video_id }}">
+  <button type="button" class="editorial-text-link" data-load-video>{% cms_text 'landing.video.play' %} ▶</button>
+  <a href="{{ video_url }}" target="_blank" rel="noopener noreferrer">{% cms_text 'landing.video.external' %} ↗</a>
+</div>
+{% endif %}

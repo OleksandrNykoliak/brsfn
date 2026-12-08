@@ -1,8 +1,9 @@
 """Request-scoped CMS template tags. Original text/assets remain usable before migrations."""
 import json
+import re
 from functools import lru_cache
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 
 from django import template
 from django.urls import translate_url
@@ -16,6 +17,95 @@ from django.templatetags.static import static
 from landing.models import SiteIdentity, SiteLink, SiteMedia, SiteText
 
 register = template.Library()
+
+
+@register.simple_tag(takes_context=True)
+def seo_metadata(context):
+    from django.utils.text import Truncator
+    from django.utils.html import strip_tags
+    for variable, body in [('event', 'description'), ('meeting', 'report'), ('edition', 'description'), ('project', 'short_description')]:
+        item = context.get(variable)
+        if item is not None:
+            title = item.localized.title or context['project'].localized.title
+            if variable == 'edition':
+                title += f' — {item.year}'
+            description = getattr(item.localized, body) or title
+            return {'title': title + ' | Boristene', 'description': Truncator(strip_tags(description)).chars(160)}
+    name = context['request'].resolver_match.view_name
+    keys = {
+        'homeview': ('homepage.t0001', 'homepage.t0002'),
+        'projects': ('landing.projects.t0001', 'landing.projects.t0002'),
+        'about': ('landing.about.t0001', 'base.meta-description'),
+        'join': ('landing.join.t0001', 'base.meta-description'),
+        'support': ('landing.support.t0001', 'landing.support.t0002'),
+        'archive': ('landing.archive.title', 'landing.archive.description'),
+        'privacy-policy': ('landing.privacy.title', 'landing.privacy.description'),
+    }
+    title_key, description_key = keys.get(name, ('base.t0002', 'base.meta-description'))
+    return {'title': cms_text(context, title_key), 'description': cms_text(context, description_key)}
+
+
+@register.simple_tag
+def youtube_id(value):
+    try:
+        parsed = urlsplit(value)
+        host = parsed.hostname
+    except ValueError:
+        return ''
+    if host in ('www.youtube.com', 'youtube.com', 'www.youtube-nocookie.com'):
+        identifier = parse_qs(parsed.query).get('v', [''])[0]
+        if parsed.path.startswith('/embed/'):
+            identifier = parsed.path.split('/')[2]
+    elif host == 'youtu.be':
+        identifier = parsed.path.strip('/')
+    else:
+        return ''
+    return identifier if re.fullmatch(r'[A-Za-z0-9_-]{11}', identifier) else ''
+
+
+@register.simple_tag
+def youtube_links(text):
+    return list(dict.fromkeys(value for value in re.findall(r'https://[^\s<>]+', text or '') if youtube_id(value)))
+
+
+@register.simple_tag
+def native_video_links(text):
+    from landing.models import Activity
+    result = []
+    for value in re.findall(r'https?://[^\s<>]+', text or ''):
+        try:
+            path = urlsplit(value).path
+        except ValueError:
+            continue
+        if not re.fullmatch(r'/media/legacy/[a-f0-9]{20}\.mp4', path):
+            continue
+        record = Activity.objects.filter(link__endswith=path).first()
+        if record is None:
+            continue
+        alternate = SiteLink.objects.filter(key='legacy.video.webm.' + Path(path).stem).first()
+        try:
+            webm = urlsplit(alternate.url).path if alternate else ''
+        except ValueError:
+            webm = ''
+        result.append({'src':path, 'poster':record.image.url if record and record.image else '',
+                       'webm':webm if re.fullmatch(r'/media/legacy/[a-f0-9]{20}\.webm',webm) else '',
+                       'title':record.localized.title if record else ''})
+    return result
+
+
+@register.filter
+def report_text(value):
+    lines = []
+    for line in (value or '').splitlines():
+        text = line.strip()
+        if text.startswith(('https://','http://')):
+            try:
+                if youtube_id(text) or re.fullmatch(r'/media/legacy/[a-f0-9]{20}\.mp4', urlsplit(text).path):
+                    continue
+            except ValueError:
+                pass
+        lines.append(line)
+    return '\n'.join(lines).strip()
 
 @lru_cache(maxsize=1)
 def _defaults():
@@ -146,8 +236,8 @@ def cms_identity(context, key):
 
 @register.simple_tag(takes_context=True)
 def language_url(context, language):
-    request = context['request']
-    return request.build_absolute_uri(translate_url(request.path, language))
+    from landing.seo import absolute_public_url, canonical_path
+    return absolute_public_url(canonical_path(context['request'], language, context.get('media_page')))
 
 
 @register.simple_tag

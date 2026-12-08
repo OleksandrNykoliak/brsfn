@@ -8,6 +8,9 @@
   <p>One place to manage page texts, projects, events, photos, partners and banking details. Edits are saved to your SQLite database and appear on the public website.</p>
 </div>
 <div class="cms-grid">
+  {% if perms.landing.view_legacyredirect or perms.landing.change_legacyredirect %}
+  <a class="cms-tile" href="{% url 'admin:landing_legacyredirect_changelist' %}"><span class="cms-tile__label">SEO</span><strong>Legacy redirects</strong><p>Manage permanent Webflow redirects and pending content mappings.</p></a>
+  {% endif %}
   {% if perms.landing.view_contactrequest or perms.landing.change_contactrequest %}
   <a class="cms-tile" href="{% url 'admin:landing_contactrequest_changelist' %}"><span class="cms-tile__label">Inbox</span><strong>Contact requests</strong><p>Review contacts and volunteer applications, update their status and keep private follow-up notes.</p></a>
   {% endif %}

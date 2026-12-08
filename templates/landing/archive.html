@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load boristene_cms %}
+{% block title %}{% cms_text 'landing.archive.title' %}{% endblock %}
+{% block meta_description %}{% cms_text 'landing.archive.description' %}{% endblock %}
+{% block content %}
+{% include 'landing/header.html' %}
+<main class="editorial-page section section--paper"><div class="container">
+  <header class="editorial-heading">
+    <h1>{% cms_text 'landing.archive.heading' %}</h1>
+    <p>{% cms_text 'landing.archive.description' %}</p>
+  </header>
+  {% regroup archive_entries by date.year as years %}
+  {% for year in years %}
+    <section class="editorial-detail-section" aria-labelledby="archive-{{ year.grouper }}">
+      <h2 id="archive-{{ year.grouper }}">{{ year.grouper }}</h2>
+      <div class="editorial-stories-grid">
+      {% for entry in year.list %}
+        <a class="editorial-story-card" href="{{ entry.url }}">
+          {% if entry.image %}<img src="{{ entry.image.url }}" alt="{{ entry.title }}" loading="lazy">
+          {% elif entry.image_url %}<img src="{{ entry.image_url }}" alt="{{ entry.title }}" loading="lazy">{% endif %}
+          <div>
+            {% if not entry.year_only %}<span>{{ entry.date|date:'d F Y' }}</span>{% endif %}
+            <h3>{{ entry.title }}</h3>
+            <p>{{ entry.text|truncatewords:30 }}</p>
+            <strong>{% cms_text 'landing.archive.open' %} ↗</strong>
+          </div>
+        </a>
+      {% endfor %}
+      </div>
+    </section>
+  {% empty %}
+    <p class="editorial-muted">{% cms_text 'landing.archive.empty' %}</p>
+  {% endfor %}
+</div></main>
+{% include 'landing/footer.html' %}
+{% endblock %}

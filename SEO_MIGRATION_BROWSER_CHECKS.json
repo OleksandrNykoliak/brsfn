@@ -1,0 +1,275 @@
+{
+  "checks": [
+    {
+      "path": "/archive/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 139.1875,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/archive/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/privacy-policy/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 139.1875,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/privacy-policy/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/about/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 90.765625,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/about/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/projects/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 138.765625,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/projects/",
+      "lang": "en",
+      "videos": 18,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/it/archive/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 139.1875,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/it/archive/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/it/privacy-policy/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 139.1875,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/it/privacy-policy/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/it/about/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 90.765625,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/it/about/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/it/projects/",
+      "width": 375,
+      "scrollWidth": 375,
+      "headingTop": 138.765625,
+      "navBottom": 63.78125,
+      "canonical": "https://www.boristene.com/it/projects/",
+      "lang": "it",
+      "videos": 18,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 375
+    },
+    {
+      "path": "/archive/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 179.1875,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/archive/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/privacy-policy/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 179.1875,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/privacy-policy/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/about/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 154.765625,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/about/",
+      "lang": "en",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/projects/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 138.765625,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/projects/",
+      "lang": "en",
+      "videos": 18,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/it/archive/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 179.1875,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/it/archive/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/it/privacy-policy/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 179.1875,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/it/privacy-policy/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/it/about/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headingTop": 154.765625,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/it/about/",
+      "lang": "it",
+      "videos": 0,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    },
+    {
+      "path": "/it/projects/",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "headingTop": 138.765625,
+      "navBottom": 75,
+      "canonical": "https://www.boristene.com/it/projects/",
+      "lang": "it",
+      "videos": 18,
+      "frames": 0,
+      "fullPortraits": true,
+      "viewport": 1440
+    }
+  ],
+  "failed_checks": [],
+  "native_video_playback": [
+    {
+      "path": "/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "width": 375,
+      "scrollWidth": 375,
+      "duration": 26.966667,
+      "currentTime": 1.212909,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "source": "http://127.0.0.1:4456/media/legacy/04398f179325fbafca75.mp4",
+      "formats": [
+        "video/mp4",
+        "video/webm"
+      ],
+      "galleryPhotos": 15
+    },
+    {
+      "path": "/it/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "width": 375,
+      "scrollWidth": 375,
+      "duration": 26.966667,
+      "currentTime": 1.201961,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "source": "http://127.0.0.1:4456/media/legacy/04398f179325fbafca75.mp4",
+      "formats": [
+        "video/mp4",
+        "video/webm"
+      ],
+      "galleryPhotos": 15
+    },
+    {
+      "path": "/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "duration": 26.966667,
+      "currentTime": 1.213231,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "source": "http://127.0.0.1:4456/media/legacy/04398f179325fbafca75.mp4",
+      "formats": [
+        "video/mp4",
+        "video/webm"
+      ],
+      "galleryPhotos": 15
+    },
+    {
+      "path": "/it/projects/ukraine-is-ukraine-festival/editions/2024/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "duration": 26.966667,
+      "currentTime": 1.202587,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "source": "http://127.0.0.1:4456/media/legacy/04398f179325fbafca75.mp4",
+      "formats": [
+        "video/mp4",
+        "video/webm"
+      ],
+      "galleryPhotos": 15
+    }
+  ]
+}

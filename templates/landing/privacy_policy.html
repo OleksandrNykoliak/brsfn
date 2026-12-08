@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load boristene_cms %}
+{% block title %}{% cms_text 'landing.privacy.title' %}{% endblock %}
+{% block meta_description %}{% cms_text 'landing.privacy.description' %}{% endblock %}
+{% block content %}
+{% include 'landing/header.html' %}
+<main class="editorial-page section section--paper"><article class="container editorial-reading">
+  <header class="editorial-heading"><h1>{% cms_text 'landing.privacy.heading' %}</h1><p>{% cms_text 'landing.privacy.updated' %}</p></header>
+  <div class="editorial-prose">
+    <h2>{% cms_text 'landing.privacy.controller.heading' %}</h2>
+    <p>{% cms_identity 'legal_name' %} · {% cms_identity 'registered_address' %}</p>
+    <p>{% cms_text 'landing.privacy.controller.text' %} <a href="{% cms_identity 'email_href' %}">{% cms_identity 'email' %}</a>.</p>
+    <h2>{% cms_text 'landing.privacy.data.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.data.text' %}</p>
+    <h2>{% cms_text 'landing.privacy.purposes.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.purposes.text' %}</p>
+    <h2>{% cms_text 'landing.privacy.storage.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.storage.text' %}</p>
+    <h2>{% cms_text 'landing.privacy.cookies.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.cookies.text' %}</p>
+    <h2>{% cms_text 'landing.privacy.external.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.external.text' %}</p>
+    <h2>{% cms_text 'landing.privacy.rights.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.rights.text' %}</p>
+    <p><a href="{% cms_identity 'email_href' %}">{% cms_identity 'email' %}</a></p>
+    <h2>{% cms_text 'landing.privacy.changes.heading' %}</h2>
+    <p>{% cms_text 'landing.privacy.changes.text' %}</p>
+  </div>
+</article></main>
+{% include 'landing/footer.html' %}
+{% endblock %}

@@ -39,11 +39,14 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'django.contrib.sitemaps',
     'landing'
 ]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'landing.middleware.SearchIndexingMiddleware',
+    'landing.middleware.LegacyRedirectMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.locale.LocaleMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -116,6 +119,10 @@ USE_I18N = True
 
 USE_TZ = True
 
+# Stable public origin: metadata must never depend on a staging/Host header.
+PUBLIC_SITE_URL = os.environ.get('BORISTENE_SITE_URL', 'https://www.boristene.com').rstrip('/')
+SEO_INDEXING_ENABLED = os.environ.get('BORISTENE_SEO_INDEXING', '1') == '1'
+
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
@@ -161,7 +168,7 @@ JAZZMIN_SETTINGS = {
     "navigation_expanded": False,
     "custom_css": "css/admin_studio.css",
     "order_with_respect_to": [
-        "landing", "landing.ContactRequest", "landing.SiteText", "landing.SiteMedia", "landing.SiteLink",
+        "landing", "landing.ContactRequest", "landing.LegacyRedirect", "landing.SiteText", "landing.SiteMedia", "landing.SiteLink",
         "landing.SiteIdentity", "landing.SupportTier", "landing.Project",
         "landing.Event", "landing.Partner", "landing.TeamMember",
     ],
@@ -174,6 +181,7 @@ JAZZMIN_SETTINGS = {
         "landing.supporttier": "fas fa-heart",
         "landing.project": "fas fa-landmark",
         "landing.contactrequest": "fas fa-inbox",
+        "landing.legacyredirect": "fas fa-route",
         "landing.event": "fas fa-calendar-alt",
         "landing.partner": "fas fa-handshake",
         "landing.teammember": "fas fa-users",

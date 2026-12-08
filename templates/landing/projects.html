@@ -40,10 +40,23 @@
 
       <section class="editorial-detail-section projects-youtube" id="youtube-channel" aria-labelledby="projects-youtube-title">
         <h2 id="projects-youtube-title">{% cms_text "landing.projects.t0035" %}</h2>
-        <p>{% cms_text "landing.projects.t0036" %}</p>
+        {% cms_text 'landing.projects.video-introduction' as video_introduction %}
+        <div class="editorial-prose">{{ video_introduction|linebreaks }}</div>
         <a class="btn btn--solid" href="{% cms_link 'landing.header.l0003' %}" target="_blank" rel="noopener noreferrer">
           {% cms_text "landing.projects.t0037" %} <span aria-hidden="true">↗</span>
         </a>
+        <p><a class="editorial-text-link" href="{% cms_link 'landing.projects.venerdi-channel' %}" target="_blank" rel="noopener noreferrer">Venerdì con BORISTENE ↗</a></p>
+        {% if channel_videos %}
+          <div class="editorial-stories-grid projects-channel-videos">
+            {% for video in channel_videos %}
+              <article class="editorial-story-card">
+                <div><h3>{{ video.localized.title }}</h3>
+                  {% include 'components/legacy_video.html' with video_url=video.link %}
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+        {% endif %}
       </section>
     </div>
   </main>

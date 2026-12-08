@@ -111,6 +111,16 @@ python manage.py runserver 127.0.0.1:4455
 
 ## Додатково
 
+### SEO-міграція Webflow → Django
+
+Повний стан міграції, кількості перенесених матеріалів, протоколи перевірок і пункти звірки джерел: [SEO_MIGRATION_REPORT.md](SEO_MIGRATION_REPORT.md). Мапінг усіх перевірених адрес: [SEO_MIGRATION_URLS.csv](SEO_MIGRATION_URLS.csv).
+
+Редиректи керуються через **Content Studio → Legacy redirects**. Після резервної копії активної БД потрібні `python manage.py migrate` та `python manage.py import_legacy_content`. Фотографії з маніфесту повинні бути в `media/legacy/`. Імпорт повторюваний; редакторські зміни не перезаписує. Для попередньої перевірки є `--dry-run`.
+
+Нові публічні сторінки: `/archive/`, `/privacy-policy/` та їхні `/it/`-версії. `BORISTENE_SITE_URL` задає origin для canonical/hreflang/sitemap; типово `https://www.boristene.com`. Для публічного staging встановлюйте `BORISTENE_SEO_INDEXING=0`, для індексованого запуску — `1`.
+
+Після запуску локального сервера виконайте `python manage.py audit_seo_migration --base-url http://127.0.0.1:4456`, щоб оновити CSV та HTTP-протокол.
+
 - Каталог стартового контенту `landing/cms_defaults.json` та міграція `0007_site_content_studio.py` створюють записи лише за відсутності. Наступні `migrate` або `sync_site_content` **не перезапишуть** ваші редакторські зміни.
 - URL-адреси й моделі старого сайту лишилися без змін; додані тільки нові таблиці.
 - Якщо на головній сторінці є декілька окремих однакових фраз (мобільна/настільна навігація), для них можуть бути окремі поля.

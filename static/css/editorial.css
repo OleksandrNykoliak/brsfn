@@ -178,6 +178,13 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}
 
 /* One shared grid for every project category. */
 .projects-catalogue{margin-top:clamp(2rem,4vw,3rem)}
+.projects-channel-videos{margin-top:2rem}
+.member-card .avatar{aspect-ratio:4/5;object-fit:contain}
+.legacy-video{display:grid;gap:.75rem;margin:1rem 0}
+.legacy-video button{justify-self:start;background:transparent;border:1px solid currentColor;border-radius:6px;padding:.75rem;cursor:pointer}
+.legacy-video a{font-size:.85rem;color:var(--orange-deep)}
+.legacy-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0}
+.legacy-native-video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;aspect-ratio:16/9;background:#111;margin:1rem 0}
 .editorial-project-grid .proj-category{display:block;margin-bottom:.55rem;color:var(--orange-deep);font-size:calc(.65rem + var(--text-size-increment));font-weight:800;line-height:1.5;letter-spacing:.04em;text-transform:uppercase}
 @media(min-width:900px){.editorial-project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 

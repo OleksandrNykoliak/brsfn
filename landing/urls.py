@@ -2,7 +2,7 @@ from django.urls import path
 
 from .views import (about_page, homeview, join_page, project_detail,
                     projects_list, support_page, event_detail, festival_edition_detail,
-                    book_club_meeting_detail)
+                    book_club_meeting_detail, archive_page, privacy_policy)
 
 urlpatterns = [
     path('', homeview, name='homeview'),
@@ -14,6 +14,8 @@ urlpatterns = [
     path('support/', support_page, name='support'),
     path('about/', about_page, name='about'),
     path('join/', join_page, name='join'),
+    path('archive/', archive_page, name='archive'),
+    path('privacy-policy/', privacy_policy, name='privacy-policy'),
 ]
 
 

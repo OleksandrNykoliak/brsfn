@@ -4,23 +4,25 @@
 <!doctype html>
 <html lang="{{ request.LANGUAGE_CODE|default:'en' }}">
 <head>
+  {% seo_metadata as page_seo %}
+  {% language_url 'en' as english_url %}
+  {% language_url 'it' as italian_url %}
+  {% language_url request.LANGUAGE_CODE as canonical_url %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>{% block title %}{% cms_text "base.t0002" %}{% endblock %}</title>
 
-  <meta name="description" content="{% block meta_description %}{% cms_text "base.meta-description" %}{% endblock %}">
-  <meta property="og:title" content="{% block og_title %}{{ block.super }}{% endblock %}">
-  <meta property="og:description" content="{% block og_description %}{% cms_text "base.og-description" %}{% endblock %}">
+  <meta name="description" content="{% block meta_description %}{{ page_seo.description }}{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}{{ page_seo.title }}{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}{{ page_seo.description }}{% endblock %}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ request.build_absolute_uri }}">
+  <meta property="og:url" content="{{ canonical_url }}">
 
-  {% language_url 'en' as english_url %}
-  {% language_url 'it' as italian_url %}
   <link rel="alternate" hreflang="en" href="{{ english_url }}">
   <link rel="alternate" hreflang="it" href="{{ italian_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ english_url }}">
-  <link rel="canonical" href="{% if request.LANGUAGE_CODE == 'it' %}{{ italian_url }}{% else %}{{ english_url }}{% endif %}">
+  <link rel="canonical" href="{{ canonical_url }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
@@ -32,7 +34,7 @@
 
   <link rel="icon" type="image/png" href="{% static 'images/Logo/PNG/Boristene_Mark_Orange.png' %}">
 
-  <link rel="stylesheet" href="{% static 'css/editorial.css' %}?v=6">
+  <link rel="stylesheet" href="{% static 'css/editorial.css' %}?v=7">
 
   {% block extra_head %}{% endblock %}
 
@@ -49,6 +51,7 @@
   <script src="{% static 'js/navigation.js' %}?v=4" defer></script>
   <script src="{% static 'js/main.js' %}?v=12" defer></script>
   <script src="{% static 'js/project-support.js' %}?v=3" defer></script>
+  <script src="{% static 'js/legacy-videos.js' %}?v=1" defer></script>
 
   {% block extra_scripts %}{% endblock %}
 </body>

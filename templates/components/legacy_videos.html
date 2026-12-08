@@ -1,0 +1,15 @@
+{% load boristene_cms %}
+{% youtube_links text as video_links %}
+{% native_video_links text as native_clips %}
+{% if video_links or native_clips %}
+<section class="editorial-detail-section">
+  <h2>{% cms_text 'landing.video.heading' %}</h2>
+  {% for video_url in video_links %}{% include 'components/legacy_video.html' %}{% endfor %}
+  {% for clip in native_clips %}
+    <video class="legacy-native-video" controls preload="none" playsinline{% if clip.poster %} poster="{{ clip.poster }}"{% endif %} aria-label="{{ clip.title }}">
+      <source src="{{ clip.src }}" type="video/mp4">
+      {% if clip.webm %}<source src="{{ clip.webm }}" type="video/webm">{% endif %}
+    </video>
+  {% endfor %}
+</section>
+{% endif %}
